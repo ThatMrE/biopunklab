@@ -5,6 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tour the Lab &mdash; Biopunk Lab</title>
   <meta name="description" content="Discover the tools, the people, and the possibilities of our labs. Take an interactive 360&deg; tour of Biopunk Lab in San Francisco.">
+  <link rel="canonical" href="https://biopunklab.com/tour-the-lab.html">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Biopunk Lab">
+  <meta property="og:url" content="https://biopunklab.com/tour-the-lab.html">
+  <meta property="og:title" content="Tour the Lab — Biopunk Lab">
+  <meta property="og:description" content="Discover the tools, the people, and the possibilities of our labs. Take an interactive 360° tour of Biopunk Lab in San Francisco.">
+  <meta property="og:image" content="https://biopunklab.com/images/logo.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Tour the Lab — Biopunk Lab">
+  <meta name="twitter:description" content="Discover the tools, the people, and the possibilities of our labs. Take an interactive 360° tour of Biopunk Lab in San Francisco.">
+  <meta name="twitter:image" content="https://biopunklab.com/images/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;700&display=swap" rel="stylesheet">
@@ -87,7 +100,7 @@
       font-size: 0.72rem;
       letter-spacing: 0.22em;
       text-transform: uppercase;
-      color: rgba(232,237,232,0.45);
+      color: rgba(232,237,232,0.58);
       margin-bottom: 1.5rem;
     }
 
@@ -140,8 +153,8 @@
 
     .viewer-tab {
       background: transparent;
-      border: 1px solid rgba(232,237,232,0.2);
-      color: rgba(232,237,232,0.5);
+      border: 1px solid rgba(232,237,232,0.5);
+      color: rgba(232,237,232,0.58);
       padding: 0.45rem 1rem;
       font-size: 0.75rem;
       letter-spacing: 0.1em;
@@ -174,7 +187,7 @@
       font-size: 0.7rem;
       letter-spacing: 0.22em;
       text-transform: uppercase;
-      color: rgba(232,237,232,0.45);
+      color: rgba(232,237,232,0.58);
       margin-bottom: 0.6rem;
     }
 
@@ -247,7 +260,7 @@
 
     .equipment-item p {
       font-size: 0.85rem;
-      color: rgba(232,237,232,0.5);
+      color: rgba(232,237,232,0.58);
       line-height: 1.6;
     }
 
@@ -269,7 +282,7 @@
     }
 
     .cta-band p {
-      color: rgba(232,237,232,0.5);
+      color: rgba(232,237,232,0.58);
       font-size: 1rem;
       line-height: 1.65;
       margin-bottom: 2rem;
@@ -291,7 +304,7 @@
     .btn-ghost {
       background: transparent;
       color: #e8ede8;
-      border: 1px solid rgba(232,237,232,0.35);
+      border: 1px solid rgba(232,237,232,0.5);
     }
     .btn-ghost:hover { border-color: #ccff00; color: #ccff00; }
 
@@ -318,7 +331,9 @@
 
     footer .footer-links {
       display: flex;
-      gap: 2rem;
+      flex-wrap: wrap;
+      gap: 0.75rem 2rem;
+      max-width: 100%;
       list-style: none;
     }
 
@@ -326,10 +341,26 @@
       font-size: 0.75rem;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: rgba(232,237,232,0.35);
+      color: rgba(232,237,232,0.58);
       transition: color 0.2s;
     }
     footer .footer-links a:hover { color: rgba(232,237,232,0.7); }
+
+
+    .footer-meta {
+      font-size: 0.72rem;
+      letter-spacing: 0.05em;
+      line-height: 1.55;
+      max-width: 100%;
+      color: rgba(232,237,232,0.58);
+    }
+    footer > * { min-width: 0; max-width: 100%; }
+
+    .footer-meta a {
+      color: #ccff00;
+      border-bottom: 1px solid rgba(204,255,0,0.55);
+    }
+    .footer-meta a:hover { color: #e8ede8; border-bottom-color: #e8ede8; }
 
     /* ── RESPONSIVE ── */
     @media (max-width: 900px) {
@@ -488,7 +519,7 @@
           <p>Full range of Eppendorf and Pipetman pipettes, tips, and consumables.</p>
         </div>
       </div>
-      <p style="margin-top:2.5rem; font-size:0.9rem; color:rgba(232,237,232,0.5);">This is a highlight reel &mdash; see the <a href="https://docs.google.com/spreadsheets/d/1l-tubEKUB8-URp2wi5zr_gIcaEQVDrW57DBD8lz0Tig/edit?gid=0#gid=0" target="_blank" rel="noopener" style="color:#ccff00;">full, live equipment inventory</a> for everything you can book.</p>
+      <p style="margin-top:2.5rem; font-size:0.9rem; color: rgba(232,237,232,0.58);">This is a highlight reel &mdash; see the <a href="https://docs.google.com/spreadsheets/d/1l-tubEKUB8-URp2wi5zr_gIcaEQVDrW57DBD8lz0Tig/edit?gid=0#gid=0" target="_blank" rel="noopener" style="color:#ccff00;">full, live equipment inventory</a> for everything you can book.</p>
     </div>
   </div>
 
@@ -515,7 +546,7 @@
       <li><a href="https://biotech-skill-tree.netlify.app/" target="_blank" rel="noopener">Skill Tree</a></li><li><a href="https://luma.com/biopunk" target="_blank" rel="noopener">Events</a></li>
       <li><a href="https://biopunk.house" target="_blank" rel="noopener">Biopunk House</a></li>
     </ul>
-    <span style="font-size:0.72rem; color:rgba(232,237,232,0.25); letter-spacing:0.05em;">&copy; 2026 Biopunk &middot; San Francisco, CA</span>
+    <span class="footer-meta">&copy; 2026 Biopunk &middot; San Francisco, CA &middot; Part of <a href="https://biopunk.community" target="_blank" rel="noopener">the Biopunk community</a></span>
   </footer>
 
   <script>

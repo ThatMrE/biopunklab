@@ -5,6 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Global Map &mdash; Biopunk Lab</title>
   <meta name="description" content="A global map of community biolabs, DIYbio spaces, and open science hubs around the world.">
+  <link rel="canonical" href="https://biopunklab.com/global-map.html">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Biopunk Lab">
+  <meta property="og:url" content="https://biopunklab.com/global-map.html">
+  <meta property="og:title" content="Global Map — Biopunk Lab">
+  <meta property="og:description" content="A global map of community biolabs, DIYbio spaces, and open science hubs around the world.">
+  <meta property="og:image" content="https://biopunklab.com/images/logo.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Global Map — Biopunk Lab">
+  <meta name="twitter:description" content="A global map of community biolabs, DIYbio spaces, and open science hubs around the world.">
+  <meta name="twitter:image" content="https://biopunklab.com/images/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;700&display=swap" rel="stylesheet">
@@ -88,7 +101,7 @@
       font-size: 0.72rem;
       letter-spacing: 0.22em;
       text-transform: uppercase;
-      color: rgba(232,237,232,0.45);
+      color: rgba(232,237,232,0.58);
       margin-bottom: 0.75rem;
     }
 
@@ -104,7 +117,7 @@
 
     .page-header p {
       font-size: 1rem;
-      color: rgba(232,237,232,0.5);
+      color: rgba(232,237,232,0.58);
       line-height: 1.65;
       max-width: 540px;
     }
@@ -138,7 +151,7 @@
       font-size: 0.72rem;
       letter-spacing: 0.15em;
       text-transform: uppercase;
-      color: rgba(232,237,232,0.4);
+      color: rgba(232,237,232,0.58);
     }
 
     /* ── MAP ── */
@@ -190,7 +203,9 @@
 
     .footer-links {
       display: flex;
-      gap: 2rem;
+      flex-wrap: wrap;
+      gap: 0.75rem 2rem;
+      max-width: 100%;
       list-style: none;
     }
 
@@ -198,10 +213,26 @@
       font-size: 0.75rem;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: rgba(232,237,232,0.35);
+      color: rgba(232,237,232,0.58);
       transition: color 0.2s;
     }
     .footer-links a:hover { color: rgba(232,237,232,0.7); }
+
+
+    .footer-meta {
+      font-size: 0.72rem;
+      letter-spacing: 0.05em;
+      line-height: 1.55;
+      max-width: 100%;
+      color: rgba(232,237,232,0.58);
+    }
+    footer > * { min-width: 0; max-width: 100%; }
+
+    .footer-meta a {
+      color: #ccff00;
+      border-bottom: 1px solid rgba(204,255,0,0.55);
+    }
+    .footer-meta a:hover { color: #e8ede8; border-bottom-color: #e8ede8; }
 
     /* ── RESPONSIVE ── */
     @media (max-width: 768px) {
@@ -312,7 +343,7 @@
       <li><a href="https://biotech-skill-tree.netlify.app/" target="_blank" rel="noopener">Skill Tree</a></li><li><a href="https://luma.com/biopunk" target="_blank" rel="noopener">Events</a></li>
       <li><a href="https://biopunk.house" target="_blank" rel="noopener">Biopunk House</a></li>
     </ul>
-    <span style="font-size:0.72rem; color:rgba(232,237,232,0.25); letter-spacing:0.05em;">&copy; 2026 Biopunk &middot; San Francisco, CA</span>
+    <span class="footer-meta">&copy; 2026 Biopunk &middot; San Francisco, CA &middot; Part of <a href="https://biopunk.community" target="_blank" rel="noopener">the Biopunk community</a></span>
   </footer>
 
 <script>

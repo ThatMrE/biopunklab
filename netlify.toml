@@ -8,3 +8,11 @@
 # Env vars to set in Netlify (Site settings -> Environment variables):
 #   AIRTABLE_TOKEN    a personal access token with data.records:read + data.records:write, scoped to the Biopunk base
 #   AIRTABLE_BASE_ID  the base id, looks like appXXXXXXXXXXXXXX
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
